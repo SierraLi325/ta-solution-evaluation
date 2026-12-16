@@ -1,5 +1,5 @@
 ---
-name: ta-solution-design
+name: ta-solution-evaluation
 description: 协助特效或工具 TA 将美术需求转化为经过行业调研、商业插件对标与学习、方案评估、工程验证、交付和运维的可复用工具方案。适用于跨 DCC、游戏引擎及运行时的工具设计，也适用于单独拆解成熟商业插件的工作流与交互、评估采购或扩展、决定自研边界。不限破碎场景。
 metadata:
   version: "2.0"
